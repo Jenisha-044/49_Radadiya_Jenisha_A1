@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NodeJS Assignment</title>
+</head>
+<body>
+
+    <h1>NodeJS AJAX Example</h1>
+
+    <button onclick="getHello()">Get Hello</button>
+
+    <p id="result"></p>
+
+    <script>
+        function getHello() {
+            fetch("/gethello")
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById("result").innerText = data;
+                });
+        }
+    </script>
+
+</body>
+</html>

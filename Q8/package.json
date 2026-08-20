@@ -1,0 +1,12 @@
+{
+  "name": "q8",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.js test",
+    "hello": "node server.js hello",
+    "welcome": "node server.js welcome",
+    "info": "node server.js info"
+  }
+}
